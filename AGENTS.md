@@ -1,5 +1,5 @@
 # Conociéndonos 2.0 — Familia · Escuela · Puente — ficha para cualquier IA
-> BORRADOR preparado por Claude el 01/12/2026. Eduardo debe corregirlo y aprobarlo.
+> Ficha oficial, aprobada por Eduardo el 01/12/2026. Solo Eduardo autoriza cambiar sus reglas.
 
 Estado: PROTOTIPO navegable (Fase 7, Iteración 1). Los datos son ficticios y viven solo en memoria mientras la pestaña está abierta: lo «simulado» es intencional y está declarado.
 Propósito: pasar de «¿cómo es este niño o niña?» a «¿en qué condiciones aparece una dificultad y qué condiciones favorecen su bienestar, participación y aprendizaje?».
@@ -20,6 +20,7 @@ R5. Mientras sea prototipo: ningún dato real, ningún servidor, y toda simulaci
 - Casos de `tests/casos.md` con resultado real pegado.
 
 ## Nunca
+- Usar datos reales en pruebas o ejemplos: las CURP y personas que aparecen en el repositorio son ficticias (confirmado por Eduardo, 01/12/2026).
 - Convertir lo simulado en «real» (guardar, enviar, autenticar) sin especificación aprobada por Eduardo.
 - Cambios de más de 400 líneas en un paso (la última versión subió 1,369 líneas de una vez).
 
