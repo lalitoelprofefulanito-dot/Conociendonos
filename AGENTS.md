@@ -22,7 +22,7 @@ R5. Mientras sea prototipo: ningún dato real, ningún servidor, y toda simulaci
 ## Nunca
 - Usar datos reales en pruebas o ejemplos: las CURP y personas que aparecen en el repositorio son ficticias (confirmado por Eduardo, 01/12/2026).
 - Convertir lo simulado en «real» (guardar, enviar, autenticar) sin especificación aprobada por Eduardo.
-- Cambios de más de 400 líneas en un paso (la última versión subió 1,369 líneas de una vez).
+- Cambios de más de 400 líneas en un paso (la última versión subió 1,369 líneas de una vez). Excepción: Eduardo puede aprobar un cambio grande (p. ej. una actualización del motor de voz) con la marca `[cambio-grande-aprobado]` en el título al integrarlo; la IA nunca escribe esa marca.
 
 ## Trabajo con varias IA
 Leer esta ficha y `TRASPASO.md` antes de empezar; actualizar `TRASPASO.md` al terminar.
